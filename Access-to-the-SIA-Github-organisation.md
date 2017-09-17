@@ -1,0 +1,6 @@
+1.	Ask the new employee for their Github username and the email they are using for Github. If they do not have one refer them to the [Github website](https://github.com/) where they can create an account for free.
+2.	Pass the username and the email they are using for Github to the SIA organisation owner who will be able to add them (Currently CM).
+3.	From there the owner will have three choices
+* If there are spare user slots available allocate one of them to the new employee
+* If there are no spare slots and we need to quickly organise access check if there are any users that can be removed e.g. people that have left or people in the team who don’t really use Github). Remove these people and allocate the freed slot to the new employee.
+* If there are no spare slots and no one can be removed refer to GM to authorise purchase of additional user slots
