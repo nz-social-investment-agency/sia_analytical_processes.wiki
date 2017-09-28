@@ -2,9 +2,13 @@
 [[Home]]
 
 # Guidelines
-[[Code Style Guidelines and Critique]]
+[Coding Style Guide](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/siu_coding_style_guide_v1.0.html)
 
-[[How to Use Git and Version Control]]
+[Code Style Critique](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/coding_style_critique.html)
+
+[Version Control with Git](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/git_version_control.html)
+
+[Statistical Guidelines](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/statistical_guidelines.html)
 
 [[How to Publish Code]]
 
