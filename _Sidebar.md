@@ -17,7 +17,7 @@
 
 [[Access to Mendeley Groups]]
 
-# SIA Designed Tools
+# SIA How to Workshops
 [[How to Create and Update the SIAL]]
 
 [[How to Use and Update the SIDF]]
