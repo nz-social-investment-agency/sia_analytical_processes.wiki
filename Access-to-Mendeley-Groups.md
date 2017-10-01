@@ -1,5 +1,3 @@
-*Page under construction*
-
 Mendeley is a research paper management tool that allows for easy referencing and collaboration. This page explains how to set up someone with access to Mendeley.
 
 There are two versions of Mendeley a desktop version and an online version. Either version can be used to add someone to a project. 
