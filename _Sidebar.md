@@ -1,6 +1,15 @@
 # Intro
 [[Home]]
 
+# Tool/Project Setup
+[[Adding a person to an IDI Project]]
+
+[[Access to the SIA Github organisation]]
+
+[[Access to Trello]]
+
+[[Access to Mendeley Groups]]
+
 # Guidelines
 [Coding Style Guide](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/siu_coding_style_guide_v1.0.html)
 
@@ -10,16 +19,9 @@
 
 [Statistical Guidelines](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/statistical_guidelines.html)
 
+[[Information on Using the IDI]]
+
 [[How to Publish Code]]
-
-# Tool/Project Setup
-[[Adding a person to an IDI Project]]
-
-[[Access to the SIA Github organisation]]
-
-[[Access to Trello]]
-
-[[Access to Mendeley Groups]]
 
 # SIA How to Workshops
 [[How to Create and Update the SIAL]]
