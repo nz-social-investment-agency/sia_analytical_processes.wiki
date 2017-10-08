@@ -57,3 +57,142 @@ Before starting check you have the latest version of master
 ### Compliance
 Explain that we need to create copies of these repos in our document management system. Get them to open up `qA537714` by using the search function. The values that need changing are shown in the image below
 
+![Searching for files](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/how_to_git_file_search.png)
+
+### While others are waiting
+
+#### Renaming files
+Renaming via the file explorer and renaming a file will mean Git will treat the original file as deleted and the renamed file as a new file. This can be problematic because it creates a break in the history of the file rather than noting the file has been renamed
+
+[Get them to navigate to the [renaming files section](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/git_version_control.html#renaming_files)]
+
+[Get them to rename CHANGELOG.txt to CHANGELOG2.txt]
+
+#### Tagging
+Tags are references that point to a particular commit. We make so many changes it is easier to refer to version 1.0.0 etc. We will look at the SIAL to see tags in action. 
+
+[Get them to navigate to the [SIAL repo](https://github.com/nz-social-investment-agency/social_investment_analytical_layer) notice the README has a badge with the tag on it]
+
+Scroll up to the top of the page again. You will see that there are several releases. Click on release. You can see the version number, the SHA number and the commit date.
+
+For more info on how to create the tags refer to the [tagging section](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/git_version_control.html#tagging_your_repository)
+
+## Appendix
+These pieces can be cut up and given to people attending the workshop
+
+### Person 1
+`git pull origin master`
+
+Go to the README – change the README header from Social Investment Analytical Layer to: Git Training
+
+`git status`
+
+`git add .`
+
+`git commit –m “updated readme”`
+
+`git push origin master`
+
+### Person 2
+`git pull origin master`
+
+Go to the README – change the line below the title from Standardised tables for doing cross agency work in the IDI. Refer to CHANGELOG.md for summary of changes. to: A repository to practice git commands on safely.
+
+`git status`
+
+`git add .`
+
+`git commit –m “updated readme”`
+
+`git push origin master`
+
+### Person 3
+`git pull origin master`
+
+Go to the README –delete the folder description section in the README
+
+`git status`
+
+`git add .`
+
+`git commit –m “updated readme”`
+
+`git push origin master`
+
+### Person 4
+`git pull origin master`
+
+Go to the README – delete the prerequisite section
+
+`git status`
+
+`git add .`
+
+`git commit –m “updated readme”`
+
+`git push origin master`
+
+### Person 5
+`git pull origin master`
+
+Go to the README – delete the output section
+
+`git status`
+
+`git add .`
+
+`git commit –m “updated readme”`
+
+`git push origin master`
+
+### Person 6
+`it pull origin master`
+Go to the README – delete the installation section
+
+`git status`
+
+`git add .`
+
+`git commit –m “updated readme”`
+
+`git push origin master`
+
+### Person 7
+`git pull origin master`
+Go to the README – delete the uninstall section
+
+`git status`
+
+`git add .`
+
+`git commit –m “updated readme”`
+
+`git push origin master`
+
+### Person 8
+`git pull origin master`
+
+Go to the README – delete the known issues section
+
+`git status`
+
+`git add .`
+
+`git commit –m “updated readme”`
+
+`git push origin master`
+
+### Person 9
+`git pull origin master`
+
+Go to the README – delete the getting help section
+
+`git status`
+
+`git add .`
+
+`git commit –m “updated readme”`
+
+`git push origin master`
+
+
