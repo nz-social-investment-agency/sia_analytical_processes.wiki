@@ -10,3 +10,11 @@ One of the helper functions includes a connection string to access the tables st
 
 In the interim those who are members of the SIA IDI project can find the markdown document html output in
 `../github_generic/rprogs/SIAtoolbox_workshop/SIAtoolbox_workshop.html`
+
+# Other notes/To Dos
+
+- Tidy up plot themes - make it possible to choose different SIA fill and colour options (using conditional arguments)  
+- Add dependency w/ RODBC library  
+- Add argument for DB name and port nbr (for connection string function). Alternatively, ask SNZ to set up DSNs.  
+- Add modified SQLwrite function  
+- Tidy/rethink Rmarkdown template (incl. removing `source(siu_setup.R)` and replacing with `library(SIAtoolbox)`)
