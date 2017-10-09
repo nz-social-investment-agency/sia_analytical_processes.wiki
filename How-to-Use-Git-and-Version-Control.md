@@ -55,9 +55,7 @@ Before starting check you have the latest version of master
 [Give a list of files we will modify so that each person has an opportunity to experiment without the hassle of dealing with merging. It is probably easiest to print these off so people can look at them. They are shown in the appendix at the bottom of this page.]
 
 ### Compliance
-Explain that we need to create copies of these repos in our document management system. Get them to open up `qA537714` by using the search function. The values that need changing are shown in the image below
-
-![Searching for files](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/how_to_git_file_search.png)
+Explain that we need to create copies of these repos in our document management system. Get them to open up `qA537714` by using the search function. Click on the magnifying glass in the document management system, search for files, check the box that allows you to search the metadata and specify the object id.
 
 ### While others are waiting
 
