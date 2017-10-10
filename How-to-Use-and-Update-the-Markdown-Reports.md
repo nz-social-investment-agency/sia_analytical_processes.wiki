@@ -9,7 +9,7 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 
 ## How to Start?
 1. Using the example structure, start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on. An example of the SQL script is seen below.
-```
+```sql
 select 
   top 1000 *, 
   'Population of interest' as pop_ind 
