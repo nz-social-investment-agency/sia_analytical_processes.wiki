@@ -8,7 +8,7 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 *  Brief understanding on how R markdown works - please go to [page](http://rmarkdown.rstudio.com/lesson-2.html)
 
 ## How to Start?
-1. Using the example structure, start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on.
+1. Using the example structure, start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on. An example of the SQL script is seen below.
 ```
 select 
   top 1000 *, 
@@ -24,3 +24,4 @@ select
 from 
   [IDI_Sandpit].[DL-MAA2016-15].[respop_2013_truancy_8to14]'
 ```
+2. Modify the **siu_setup.R**  in the rprogs folder using R studio
