@@ -22,6 +22,6 @@ select
   top 2000 *, 
   'Comparison population' as pop_ind 
 from 
-  [IDI_Sandpit].[DL-MAA2016-15].[respop_2013_truancy_8to14]'
+  [IDI_Sandpit].[DL-MAA2016-15].[respop_2013_truancy_8to14]
 ```
 2. Modify the **siu_setup.R**  in the rprogs folder using R studio
