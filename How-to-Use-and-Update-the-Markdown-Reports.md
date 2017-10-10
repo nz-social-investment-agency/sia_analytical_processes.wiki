@@ -5,6 +5,7 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 
 *  An example of the folder structure of an R markdown report is in [SIA tool box](https://github.com/nz-social-investment-agency/SIAtoolbox).
 
-*  Brief understanding on how R markdown works - please go to [page] (http://rmarkdown.rstudio.com/lesson-2.html)
+*  Brief understanding on how R markdown works - please go to [page](http://rmarkdown.rstudio.com/lesson-2.html)
 
 ## How to Start?
+1. Using the example structure 
