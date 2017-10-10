@@ -26,9 +26,9 @@ from
 ```
 2. Modify the **siu_setup.R**  in the rprogs folder using R studio
 
-'''r
+```r
 ###Create connection string function - courtesy: Cristopher Ball
 set_conn_string <- function(db="IDI_Sandpit")...
 
 ##Create
-'''
+```
