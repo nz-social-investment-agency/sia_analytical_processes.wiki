@@ -7,4 +7,4 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 
 *  Brief understanding on how R markdown works - please go to [page] (http://rmarkdown.rstudio.com/lesson-2.html)
 
-##How to Start?
+## How to Start?
