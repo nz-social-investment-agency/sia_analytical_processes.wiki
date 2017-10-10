@@ -1,4 +1,4 @@
-This page contains the notes for the How to Use and Update the Markdown Reports specifically for SIA projects. Note that the theme and colours for the reports or based on SIA colours. The report is created using R program 
+This page contains the notes for the How to Use and Update the Markdown Reports specifically for SIA projects. Note that the theme and colours for the reports are based on SIA colours. The report is created using R program 
 
 ## Pre-Requisites
 *  Ensure that library (rmarkdown) has been installed in your R environment before you start. Details regarding how to install packages/libraries in R please go to [guide](https://www.youtube.com/watch?v=3RWb5U3X-T8).
@@ -7,4 +7,4 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 
 *  Brief understanding on how R markdown works - please go to [page] (http://rmarkdown.rstudio.com/lesson-2.html)
 
-*details coming soon*
+##How to Start?
