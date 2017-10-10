@@ -1,5 +1,3 @@
-*page under construction*
-
 The Social Investment Measurement Map (SIMM) provides people with information on what type of measures are available before they access Statistics New Zealand's Integrated Data Infrastructure (IDI). It's intended to be used during the scoping phase of a project to assess what can be measured in the IDI. The majority, but not all, of the indicators in the IDI are listed in the SIMM. These are the instructions to update the SIMM. 
 
 Info on how to use the SIMM can be found [here](https://www.sia.govt.nz/tools-and-guides/measurement-map/simm-guide).
@@ -22,5 +20,8 @@ Info on how to use the SIMM can be found [here](https://www.sia.govt.nz/tools-an
 4. Create a CSV version which is able to be downloaded from the website called `simm-table.csv` (save over previous version).
 5. Navigate to [codebeautify.org](codebeautify.org) using Chrome browser. Choose the `Excel to HTML` option. Browse for and select the `table.xlsx` spreadsheet you saved. Download the HTML file to the `data` folder (preferably with a date suffix).
 6. Open the new HTML file in a text editor. Copy the HTML table from the second set of `<tr>` tags (i.e. just above where the first ID number is). Open `index.html` in the `indicators-table` folder (one level up). Paste the new table over the old table (i.e. paste it over everything between the `<tbody>` tags. Make updates in other parts of the HTML where needed (i.e. update or change column names or values).
-7. Use `git` to add/commit/push back to `origin develop`. Test the newly updated SIMM on the dev website (`http://siu-uat.cwp.govt.nz/admin`). 
-8. When ready, merge master with develop and **Need to finish this point**
+7. Use `git` to add/commit/push back to `origin develop`. Deploy to the UAT website (`http://siu-uat.cwp.govt.nz/admin`) and test the newly updated SIMM. 
+8. When ready, publish and deploy to the production site.
+
+**Need to link to pusblish/deployment page**
+ 
