@@ -9,7 +9,8 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 
 ## How to Start?
 1. Using the example structure, start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on.
-``select 
+```
+select 
   top 1000 *, 
   'Population of interest' as pop_ind 
 from
@@ -21,4 +22,5 @@ select
   top 2000 *, 
   'Comparison population' as pop_ind 
 from 
-  [IDI_Sandpit].[DL-MAA2016-15].[respop_2013_truancy_8to14]'``
+  [IDI_Sandpit].[DL-MAA2016-15].[respop_2013_truancy_8to14]'
+```
