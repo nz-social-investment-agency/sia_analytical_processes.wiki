@@ -1,7 +1,7 @@
 This page contains the notes for the How to Use and Update the Markdown Reports specifically for SIA projects. Note that the theme and colours for the reports are based on SIA colours. The report is created using R programming.
 
 ## Pre-Requisites
-*  Ensure that library (rmarkdown) has been installed in your R environment before you start. Details regarding how to install packages/libraries in R please go to [guide](https://www.youtube.com/watch?v=3RWb5U3X-T8).
+*  Ensure that library (rmarkdown) and the SIA toolbox has been installed in your R environment before you start. Details regarding how to install packages/libraries in R please go to [guide](https://www.youtube.com/watch?v=3RWb5U3X-T8).
 
 *  An example of the folder structure of an R markdown report is in [SIA tool box](https://github.com/nz-social-investment-agency/SIAtoolbox).
 
@@ -25,3 +25,10 @@ from
   [IDI_Sandpit].[DL-MAA2016-15].[respop_2013_truancy_8to14]
 ```
 2. Modify the **siu_setup.R**  in the rprogs folder using R studio
+
+'''r
+###Create connection string function - courtesy: Cristopher Ball
+set_conn_string <- function(db="IDI_Sandpit")...
+
+##Create
+'''
