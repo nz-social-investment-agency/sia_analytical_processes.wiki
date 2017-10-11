@@ -5,7 +5,7 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 
 *  An example of the folder structure of an R markdown report has been downloaded in your directory. The source of this is at the [SIA tool box page](https://github.com/nz-social-investment-agency/SIAtoolbox).
 
-*  Brief understanding on how R markdown works - please go to [page](http://rmarkdown.rstudio.com/lesson-2.html)
+*  Want to know more about what R markdown is?  - please go to [page](http://rmarkdown.rstudio.com/lesson-2.html)
 
 ## How to Start?
 1. Using the example structure provided, start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on. An example of the SQL script is seen below.
