@@ -7,7 +7,7 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 
 *  Want to know more about what R markdown is?  - please go to [page](http://rmarkdown.rstudio.com/lesson-2.html)
 
-## How to Start?
+## How to Start? 5 main components ---
 1. Using the example structure provided, start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on. An example of the SQL script is seen below.
 ```sql
 select 
@@ -97,4 +97,4 @@ analysis_dataset <- tmp %>%
 }
 ``` 
 
-## Compiling all the R pro
+## Compiling all components and Kniting into HTML
