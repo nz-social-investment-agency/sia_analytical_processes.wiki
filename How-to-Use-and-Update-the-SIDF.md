@@ -96,12 +96,12 @@ It is recommended that you look at these to see the data foundation in action.
 
 Each of these is tweaked slightly to suit the analysis. For instance, the vulnerable mothers work has two main scripts – two create two analysis tables via the data foundation; one for the children and one for the mothers.
 
-## Running the SIAL (full version on README)
+## Running the SIDF (full version on README)
 
-If you do not have a copy of the SIAL in your IDI project folder refer to the README for installation instructions
+If you do not have a copy of the SIDF in your IDI project folder refer to the README for installation instructions
 Break into three groups and go to the readme and follow the [example]( https://github.com/nz-social-investment-agency/social_investment_data_foundation#example)
 
-**Warning:** Do not have more than 3 groups running the SIAL. We have encountered severe performance issues when we run such workshops with multiple instances. 
+**Warning:** Do not have more than 3 groups running the SIDF. We have encountered severe performance issues when we run such workshops with multiple instances. 
 
 ### Comments 
 **si_get_cohort_example.sas**
