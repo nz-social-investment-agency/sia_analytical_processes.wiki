@@ -44,3 +44,28 @@ theme_siu <- function(base_size=12,base_family="")
 3. Leave the current functions in the **sia_rmd_functions.R** in the rprogs folder. Currently there are bar, line and table charts code in there. If you would like to add more graphical functions here, you may do so.
 
 4. To preprocess your data into bands, groups and levels - modify the **preprocessing_demo.R**, depending on what data you have in your dataset
+```r
+###Renaming and deriving new vars etc.
+
+analysis_dataset <- tmp %>%
+  rename(
+    ethnicity = ethnicity_name
+    ,region = region_name
+    ,gender = sex_name
+  ) %>%
+  mutate(
+    ## Reorder pop_ind
+    pop_ind = factor(pop_ind, levels = c('Population of interest', 'Comparison population'))
+    ,region = stringr::str_replace(region, " Region", "")
+    ,region_collapse = ifelse(as.character(region) %in% c('Tasman', 'Nelson', 'Marlborough',
+                                                          'West Coast', 'Southland', 'Otago'),
+                              "Rest of South Island", as.character(region))
+    # ,cyf_abuse = ifelse(cyf_abuse_2yrs_flag == 1, "Yes", "No")
+    # ,cnp_event = ifelse(cyf_cnpevent_2yrs_flag == 1, "Yes", "No")
+    # ,yju_event = ifelse(cyf_yjuevent_2yrs_flag == 1, "Yes", "No")
+    #
+    # ,no_phoenrol_ind_2yrs = ifelse(pho_enrolled_flag == 0, "Yes", "No")
+
+    ,dep_index = factor(dep_index)
+  )
+```
