@@ -43,4 +43,4 @@ theme_siu <- function(base_size=12,base_family="")
 
 3. Leave the current functions in the **sia_rmd_functions.R** in the rprogs folder. Currently there are bar, line and table charts code in there. If you would like to add more graphical functions here, you may do so.
 
-4. 
+4. To preprocess your data into bands, groups and levels - modify the **preprocessing_demo.R**
