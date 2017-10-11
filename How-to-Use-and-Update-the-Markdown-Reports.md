@@ -24,11 +24,18 @@ select
 from 
   [IDI_Sandpit].[DL-MAA2016-15].[respop_2013_truancy_8to14]
 ```
-2. Modify the **siu_setup.R**  in the rprogs folder using R studio
+2. Modify the **siu_setup.R**  in the rprogs folder using R studio, here the only change is if you are not using the Sandpit to store your datasets -
 
 ```r
 ###Create connection string function - courtesy: Cristopher Ball
 set_conn_string <- function(db="IDI_Sandpit")...
 
 ##Create
+```
+OR if you would like to change the colours and theme used for the report
+
+```r
+###theme_siu <- function(base_size=12,base_family="")
+  {
+    half_line<-base_size/2
 ```
