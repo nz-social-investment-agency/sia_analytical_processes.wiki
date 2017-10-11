@@ -69,3 +69,5 @@ analysis_dataset <- tmp %>%
     ,dep_index = factor(dep_index)
   )
 ```
+5. (Optional) - If you are a CSS savy person, you could modify the look of the report at the CSS 
+##Compiling all the R pro
