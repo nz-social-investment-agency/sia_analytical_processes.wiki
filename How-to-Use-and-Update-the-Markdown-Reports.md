@@ -35,7 +35,8 @@ set_conn_string <- function(db="IDI_Sandpit")...
 OR if you would like to change the colours and theme used for the report
 
 ```r
-###theme_siu <- function(base_size=12,base_family="")
+###theme_siu###
+theme_siu <- function(base_size=12,base_family="")
   {
     half_line<-base_size/2
 ```
