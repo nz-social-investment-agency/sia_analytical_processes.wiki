@@ -24,7 +24,7 @@ select
 from 
   [IDI_Sandpit].[DL-MAA2016-15].[respop_2013_truancy_8to14]
 ```
-use pop_ind as a distinction population you would wish to comapre and do your analysis with.
+use pop_ind as a distinction population you would wish to compare and do your analysis with.
 
 2. Modify the **siu_setup.R**  in the rprogs folder using R studio. This is only if you are not using the IDI_Sandpit to store your datasets -
 
