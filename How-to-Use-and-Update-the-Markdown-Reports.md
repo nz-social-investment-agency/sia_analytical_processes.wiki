@@ -3,12 +3,12 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 ## Pre-Requisites
 *  Ensure that library (rmarkdown) and the SIA toolbox has been installed in your R environment before you start. Details regarding how to install packages/libraries in R please go to [guide](https://www.youtube.com/watch?v=3RWb5U3X-T8).
 
-*  An example of the folder structure of an R markdown report is in [SIA tool box](https://github.com/nz-social-investment-agency/SIAtoolbox).
+*  An example of the folder structure of an R markdown report has been downloaded in your directory. The source of this is at the [SIA tool box page](https://github.com/nz-social-investment-agency/SIAtoolbox).
 
 *  Brief understanding on how R markdown works - please go to [page](http://rmarkdown.rstudio.com/lesson-2.html)
 
 ## How to Start?
-1. Using the example structure, start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on. An example of the SQL script is seen below.
+1. Using the example structure provided, start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on. An example of the SQL script is seen below.
 ```sql
 select 
   top 1000 *, 
@@ -24,7 +24,9 @@ select
 from 
   [IDI_Sandpit].[DL-MAA2016-15].[respop_2013_truancy_8to14]
 ```
-2. Modify the **siu_setup.R**  in the rprogs folder using R studio only if you are not using the IDI_Sandpit to store your datasets -
+use pop_ind as a distinction population you would wish to comapre and do your analysis with.
+
+2. Modify the **siu_setup.R**  in the rprogs folder using R studio. This is only if you are not using the IDI_Sandpit to store your datasets -
 
 ```r
 ###Create connection string function - courtesy: Cristopher Ball
@@ -38,3 +40,7 @@ theme_siu <- function(base_size=12,base_family="")
   {
     half_line<-base_size/2 ...
 ```
+
+3. Leave the current functions in the **sia_rmd_functions.R** in the rprogs folder. Currently there are bar, line and table charts code in there. If you would like to add more graphical functions here, you may do so.
+
+4. 
