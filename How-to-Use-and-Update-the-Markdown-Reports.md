@@ -69,5 +69,32 @@ analysis_dataset <- tmp %>%
     ,dep_index = factor(dep_index)
   )
 ```
-5. (Optional) - If you are a CSS savy person, you could modify the look of the report at the CSS 
-##Compiling all the R pro
+5. (Optional) - If you are a CSS savy person, you could modify the look of the report using the file **report.css** - here is an example of the css code
+
+```css
+#header {
+   background-color:#F47C20;
+   /*opacity:0.8;*/
+   background-image:url(./sia_logo.svg);
+   background-repeat: no-repeat;
+   background-position: 107%;
+   background-size: 30%;
+   color: white;
+   border-radius: 5px;
+   padding-left: 10px;
+   padding-bottom: 5px;
+}
+
+.title {
+  padding-top: 15px;
+  padding-left: 10px;
+  padding-right: 20%;
+}
+
+.active.list-group-item, .active.list-group-item:focus, .active.list-group-item:hover {
+  background-color: #F47C20;
+  border-color: #fff;
+}
+``` 
+
+## Compiling all the R pro
