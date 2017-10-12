@@ -117,3 +117,5 @@ age_chunk <- function(){
 ## Compiling all 6 components and Kniting into HTML
 
 1. Open the **xxx.Rmd** file in R studio - in the example the file is called **skeleton.Rmd**
+
+![Screenshot](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/Rmd.PNG)
