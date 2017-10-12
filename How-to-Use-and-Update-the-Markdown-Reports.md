@@ -84,7 +84,7 @@ age_chunk <- function(){
   return(list(plot = plt, table = tb))
   
 } 
-```r
+```
 
 6. (Optional) - If you are a CSS savy person, you could modify the look of the report using the file **report.css** - here is an example of the css code
 
