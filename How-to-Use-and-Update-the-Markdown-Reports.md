@@ -41,7 +41,7 @@ theme_siu <- function(base_size=12,base_family="")
     half_line<-base_size/2 ...
 ```
 
-3. Leave the current functions in the **sia_rmd_functions.R** in the rprogs folder. Currently there are bar, line and table charts code in there. If you would like to add more graphical functions here, you may do so.
+3. Leave the current functions in the **sia_rmd_functions.R** in the rprogs folder. Currently there are bar, line and table functions in there which will be used in the **siu_rmd_outcome_functions.R**. If you would like to add more graphical functions here, you may do so.
 
 4. To preprocess your data into bands, groups and levels - modify the **preprocessing_demo.R**, depending on what data you have in your dataset
 ```r
@@ -69,7 +69,9 @@ analysis_dataset <- tmp %>%
     ,dep_index = factor(dep_index)
   )
 ```
-5. (Optional) - If you are a CSS savy person, you could modify the look of the report using the file **report.css** - here is an example of the css code
+5. To modify the plots and tables of the report, 
+
+6. (Optional) - If you are a CSS savy person, you could modify the look of the report using the file **report.css** - here is an example of the css code
 
 ```css
 #header {
