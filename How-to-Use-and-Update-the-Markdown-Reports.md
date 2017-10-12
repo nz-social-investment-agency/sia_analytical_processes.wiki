@@ -69,7 +69,7 @@ analysis_dataset <- tmp %>%
     ,dep_index = factor(dep_index)
   )
 ```
-5. To modify the plots and tables content of the report, add or change **siu_rmd_outcome_functions.R** by creating specific functions of interests. The structure of these outcomes are quite straightforward For example:
+5. To modify the plots and tables content of the report, add or change **siu_rmd_outcome_functions.R** by creating specific functions of interests. The structure of these outcomes are quite straightforward, however the user decides on how each analysis is displayed using functions from **sia_rmd_functions.R** , i.e bar, line or chart . An example:
 
 ```r
 ## Age
@@ -129,4 +129,6 @@ age_chunk <- function(){
 * Update tracking number at the bottom
 * Update/remove all placeholders (e.g. the 99999 values in the example commentary)
 ```
-3.
+3. Modify the context of the report based on what you intend to report
+
+4.Add in desired chunks into the Rmd file which 
