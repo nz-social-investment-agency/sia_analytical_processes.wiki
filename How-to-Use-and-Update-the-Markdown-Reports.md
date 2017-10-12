@@ -120,7 +120,7 @@ age_chunk <- function(){
 
 ![Screenshot](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/Rmd.PNG)
 
-2. Follow the instructions on what is needed before running the template. Most of the work already has been done through the 6 components pre-requisite above. 
+2. Follow the instructions on what is needed before 'Knitting' the template. Most of the work already has been done through the 6 components pre-requisite above. 
 ```r
 
 ## Template instructions/to dos (delete me)
@@ -131,4 +131,13 @@ age_chunk <- function(){
 ```
 3. Modify the context of the report based on what you intend to report
 
-4.Add in desired chunks into the Rmd file which 
+4. Add in desired chunks of plots into the Rmd file which looks like this.
+
+```r
+#### Gender
+
+```{r gender, echo = FALSE}
+gender_chunk()$plot
+gender_chunk()$table
+```
+```
