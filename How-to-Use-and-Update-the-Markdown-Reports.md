@@ -143,4 +143,5 @@ gender_chunk()$table
 
 5. Add the SIA tracking number at the end base on project
 
-6. Click Knit to HTML i.e
+6. Click Knit to HTML 
+![Screenshot](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/knit.PNG)
