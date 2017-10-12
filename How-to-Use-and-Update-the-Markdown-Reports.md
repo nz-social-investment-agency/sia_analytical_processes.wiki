@@ -69,7 +69,22 @@ analysis_dataset <- tmp %>%
     ,dep_index = factor(dep_index)
   )
 ```
-5. To modify the plots and tables of the report, 
+5. To modify the plots and tables content of the report, add or change **siu_rmd_outcome_functions.R** by creating specific functions of interests. The structure of these outcomes are quite straightforward For example:
+
+```r
+## Age
+age_chunk <- function(){
+  
+  df_rr3 <- pop_counts_rr3("age")
+  
+  plt <- df_rr3 %>% ggplot_siu_line("age", "prop", "pop_ind", "Age", "Proportion")
+  
+  tb <- df_rr3 %>% siu_rmd_table("age")
+  
+  return(list(plot = plt, table = tb))
+  
+} 
+```r
 
 6. (Optional) - If you are a CSS savy person, you could modify the look of the report using the file **report.css** - here is an example of the css code
 
