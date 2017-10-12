@@ -119,3 +119,14 @@ age_chunk <- function(){
 1. Open the **xxx.Rmd** file in R studio - in the example the file is called **skeleton.Rmd**
 
 ![Screenshot](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/Rmd.PNG)
+
+2. Follow the instructions on what is needed before running the template. Most of the work already has been done through the 6 components pre-requisite above. 
+```r
+
+## Template instructions/to dos (delete me)
+
+* Rename title (above)
+* Update tracking number at the bottom
+* Update/remove all placeholders (e.g. the 99999 values in the example commentary)
+```
+3.
