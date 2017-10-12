@@ -140,4 +140,4 @@ age_chunk <- function(){
 gender_chunk()$plot
 gender_chunk()$table
 ```
-```
+
