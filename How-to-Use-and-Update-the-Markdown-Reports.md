@@ -32,7 +32,7 @@ use pop_ind as a distinction population you would wish to compare and do your an
 ###Create connection string function - courtesy: Cristopher Ball
 set_conn_string <- function(db="IDI_Sandpit")...
 ```
-OR if you would like to change the colours and theme used for the report, by default it is using the SIU theme colours
+OR if you would like to change the colours and theme used for the report, by default it is using the SIA theme colours
 
 ```r
 ###theme_siu###
