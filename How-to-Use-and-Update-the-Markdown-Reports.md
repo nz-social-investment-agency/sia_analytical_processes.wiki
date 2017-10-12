@@ -141,3 +141,6 @@ gender_chunk()$plot
 gender_chunk()$table
 ```
 
+5. Add the SIA tracking number at the end base on project
+
+6. Click Knit to HTML i.e
