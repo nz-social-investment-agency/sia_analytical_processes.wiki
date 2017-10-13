@@ -9,6 +9,11 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 
 
 ## How to start? ---Installing R markdown and saving a skeleton structure ---
+1. Open you R studio session and load library(rmarkdown) and library(SIAtoolbox)
+
+2. Go to File > New File > R Markdown
+
+3. Click 'From Template' and select 'SIA Report Template' . See example
 
 
 ## ---The 6 main components ---
