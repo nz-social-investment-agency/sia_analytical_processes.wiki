@@ -1,14 +1,14 @@
 This page contains the notes for the How to Use and Update the Markdown Reports specifically for SIA projects. Note that the theme and colours for the reports are based on SIA colours. The report is created mainly using R programming.
 
 ## Pre-Requisites
-*  Ensure that library (rmarkdown) and the SIA toolbox has been installed in your R environment before you start. Details regarding how to install packages/libraries in R please go to [guide](https://www.youtube.com/watch?v=3RWb5U3X-T8).
+*  Ensure that library (rmarkdown) has been installed in your R environment before you start. Details regarding how to install packages/libraries in R please go to [guide](https://www.youtube.com/watch?v=3RWb5U3X-T8).
 
 *  An example of the folder structure of an R markdown report has been downloaded in your directory. The source of this is at the [SIA tool box page](https://github.com/nz-social-investment-agency/SIAtoolbox).
 
 *  Want to know more about what R markdown is?  - please go to [page](http://rmarkdown.rstudio.com/lesson-2.html)
 
 
-##Installing R markdown and saving a skeleton structure
+## Installing R markdown and saving a skeleton structure
 
 
 ## How to Start? 6 main components ---
