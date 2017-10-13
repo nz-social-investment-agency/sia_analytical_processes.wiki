@@ -13,7 +13,8 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 
 2. Go to File > New File > R Markdown
 
-3. Click 'From Template' and select 'SIA Report Template' . See example
+3. Click 'From Template' and select 'SIA Report Template' . See example below:
+
 
 
 ## ---The 6 main components ---
@@ -125,7 +126,7 @@ age_chunk <- function(){
 
 ## Compiling all 6 components and Kniting into HTML
 
-1. Open the **xxx.Rmd** file in R studio - in the example the file is called **skeleton.Rmd**
+1. Open the **xxx.Rmd** file in R studio, where xxx is the name of the r markdown file you have created.
 
 ![Screenshot](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/Rmd.PNG)
 
