@@ -19,7 +19,7 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 4. Decide the name of the folder and where you would like to save the location of the files.
 
 
-## ---The 6 core components ---
+## ---The 6 core components ---beware some coding required here ---
 1. Go to the saved location of the r markdown folder you have created and start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on. An example of the SQL script is seen below.
 ```sql
 select 
@@ -157,3 +157,5 @@ gender_chunk()$table
 
 6. Click Knit to HTML 
 ![Screenshot2](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/knit.png)
+
+7. Do whatever you can to make it work - clear cache, jump on one leg, push ups - if it works Hooray else repeat step 6
