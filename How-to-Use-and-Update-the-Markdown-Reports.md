@@ -16,10 +16,11 @@ This page contains the notes for the How to Use and Update the Markdown Reports 
 3. Click 'From Template' and select 'SIA Report Template' . See example below:
 ![Screenshot0](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/report.png)
 
+4. Decide the name of the folder and where you would like to save the location of the files.
 
 
-## ---The 6 main components ---
-1. Using the example structure provided, start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on. An example of the SQL script is seen below.
+## ---The 6 core components ---
+1. Go to the saved location of the r markdown folder you have created and start first with the file **data_query.sql**. This is where you write your desired SQL code to call upon the dataset of interest you wish to report on. An example of the SQL script is seen below.
 ```sql
 select 
   top 1000 *, 
