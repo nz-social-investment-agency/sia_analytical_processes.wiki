@@ -159,3 +159,5 @@ gender_chunk()$table
 ![Screenshot2](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/knit.png)
 
 7. Do whatever you can to make it work - clear cache, jump on one leg, push ups - if it works Hooray else repeat step 6
+
+## Exercises - Practice you know makes...
