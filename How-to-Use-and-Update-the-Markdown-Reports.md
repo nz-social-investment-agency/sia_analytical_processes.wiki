@@ -161,3 +161,6 @@ gender_chunk()$table
 7. Do whatever you can to make it work - clear cache, jump on one leg, push ups - if it works Hooray else repeat step 6
 
 ## Exercises - Practice you know makes...
+1. Run the template of markdown report using R studio in your own folder - you can call the file and folder whatever you wish. Knit and Run the template report and admire for a while what you have created.
+
+2. Modify the template by removing the (delete me) , Adding in your own context (in .rmd), 
