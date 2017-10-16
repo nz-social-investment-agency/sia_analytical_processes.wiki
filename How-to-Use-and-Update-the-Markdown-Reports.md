@@ -179,3 +179,4 @@ i.e use in.rmd
 There are **`r pop_cnt`** total people
 ```
 - Changing the colours rather then grey and black in the graphs (see setup.R)
+- Add a chart and table in the markdown report , for CYF abuse events (modify both .rmd and see sia_rmd_outcome_chunks.R)
