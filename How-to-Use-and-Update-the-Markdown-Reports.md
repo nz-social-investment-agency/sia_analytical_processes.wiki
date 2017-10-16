@@ -163,8 +163,10 @@ gender_chunk()$table
 ## Exercises - Practice you know makes...
 1. Run the template of markdown report using R studio in your own folder - you can call the file and folder whatever you wish. Knit and Run the template report and admire for a while what you have created.
 
-2. Modify the template by removing the (delete me) , Adding in your own context (in .rmd), 
-Having a population count variable which is used in the report i.e there are 999 total XXX people in this population,
+2. Modify the template by
+- removing the (delete me) 
+- Adding in your own context (in .rmd) 
+-Having a population count variable which is used in the report i.e there are 999 total XXX people in this population,
 i.e use in.rmd
 ```r
 # pop_cnt <- analysis_dataset %>%
@@ -176,3 +178,4 @@ i.e use in.rmd
 
 There are **`r pop_cnt`** total people
 ```
+-Changing the colours rather then grey and black in the graphs (see setup.R)
