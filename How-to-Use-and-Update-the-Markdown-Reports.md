@@ -166,7 +166,7 @@ gender_chunk()$table
 2. Modify the template by
 - removing the (delete me) 
 - Adding in your own context (in .rmd) 
--Having a population count variable which is used in the report i.e there are 999 total XXX people in this population,
+- Having a population count variable which is used in the report i.e there are 999 total XXX people in this population,
 i.e use in.rmd
 ```r
 # pop_cnt <- analysis_dataset %>%
@@ -178,4 +178,4 @@ i.e use in.rmd
 
 There are **`r pop_cnt`** total people
 ```
--Changing the colours rather then grey and black in the graphs (see setup.R)
+- Changing the colours rather then grey and black in the graphs (see setup.R)
