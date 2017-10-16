@@ -180,3 +180,5 @@ There are **`r pop_cnt`** total people
 ```
 - Changing the colours rather then grey and black in the graphs (see setup.R)
 - Add a chart and table in the markdown report , for CYF abuse events (modify both .rmd , sia_rmd_outcome_chunks.R and preprocess_demo.R)
+
+3. (Advance/Optional) Take one of the iwi reports in the markdown report folder in the SIA IDI environment. Create a report based on another iwi not covered there - if you want change the outlook of the report in terms of css / colours. Add in outcome chunk of 
