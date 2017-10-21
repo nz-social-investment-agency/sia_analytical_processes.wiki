@@ -1,3 +1,5 @@
 The Integrated Data Infrastructure (IDI) is a large research database containing microdata about people and households from various agencies and surveys. The SIA uses the IDI to do the bulk of their analysis. 
 
 There are some documents by the Virtual Health Information Network (VHIN) that explain how to use the IDI. These guides can be found [here](https://vhin.co.nz/guides/). The SIA is also looking for feedback from its new employees regarding using the IDI. This information could be used to build another how to guide to supplement what the VHIN have provided.
+
+For those who are looking at working with SQL, SAS and R efficiently in the IDI, one of the M&I team members presented a SUNZ talk on this. The slides are available [here](https://www.sas.com/en_au/user-groups/sunz.html#presentations).
