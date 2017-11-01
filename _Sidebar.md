@@ -19,6 +19,8 @@
 
 [Statistical Guidelines](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/statistical_guidelines.html)
 
+[Graph databases and visualisations](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/neo4j_and_graph_databases.html)
+
 [[Information on Using the IDI]]
 
 [[How to Publish Code]]
