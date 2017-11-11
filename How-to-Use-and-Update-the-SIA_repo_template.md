@@ -1,5 +1,3 @@
-*page under construction*
-
 Overviews and instructions on how to use the SIA repo template are found in the [README](https://github.com/nz-social-investment-agency/sia_repo_template/blob/master/README.md).
 
 This page contains the notes for the *How to Workshops* that SIA runs.
