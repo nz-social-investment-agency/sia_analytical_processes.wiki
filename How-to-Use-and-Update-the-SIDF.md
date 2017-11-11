@@ -1,5 +1,3 @@
-*Page Under Construction*
-
 Overviews and instructions on how to install and run the SIDF are found in the [SIDF README](https://github.com/nz-social-investment-agency/social_investment_data_foundation).
 
 This page contains the notes for the *How to Workshops* that SIA runs.
