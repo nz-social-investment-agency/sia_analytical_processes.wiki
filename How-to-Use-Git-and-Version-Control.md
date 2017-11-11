@@ -1,5 +1,3 @@
-*page under construction*
-
 # Git and Version Control Workshop Notes
 
 This page contains the notes for the *How to Workshops* that SIA runs. It is a one hour subset of the full version of commands shown on the [Version Control with Git page]( https://nz-social-investment-agency.github.io/sia_analytical_processes/output/git_version_control.html).
@@ -9,10 +7,10 @@ Before starting this workshop you will need to create a toy version of the SIAL.
 
 1. Use the steps shown [here]( https://nz-social-investment-agency.github.io/sia_analytical_processes/output/git_version_control.html#setting_up_a_new_repository) to create a new repo called `git_training`.
 2. Go to the [SIAL repo]( https://github.com/nz-social-investment-agency/social_investment_analytical_layer) and download the zip file if you don’t have one already. Unzip this file so you can access the contents within it.
-3. Use Ctrl + click to select and then copy and paste thefollowing: the folders, readme, licence and change log (**don’t do Ctrl + A otherwise you will copy the hidden .git folder which has all the versioning info for the actual SIAL**)
+3. Use Ctrl + click to select and then copy and paste the following: the folders, readme, licence, contributing and change log (**don’t do Ctrl + A otherwise you will copy the hidden .git folder which has all the versioning info for the actual SIAL**)
 
 ## Attendee Setup
-Before coming to this workshop you must have Git installed on your machines. You can do this by following the instructions [here]( https://nz-social-investment-agency.github.io/sia_analytical_processes/output/git_version_control.html#the_basics)
+Before coming to this workshop you must have Git installed on your machines. You can do this by following the instructions [here]( https://nz-social-investment-agency.github.io/sia_analytical_processes/output/git_version_control.html#the_basics). Please ensure that your config files are set up so that you are ready to push changes through to GitHub. Info on setting the config are found [here](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/git_version_control.html#setting_up_git_on_your_machine) with [troubleshooting](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/git_version_control.html#troubleshooting_-_cannot_connect) also available.
 
 ## Overview
 Version control allows for a team to collaborate on code without overwriting changes and allows people to track how the code evolved. It makes it very easy to create and move between different versions of your code, flag issues or enhancements for the code and so on.
