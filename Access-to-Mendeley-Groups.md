@@ -11,7 +11,7 @@ To add someone via the desktop version:
 
 ![Adding members to Mendeley](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/mendeley_add_memebers.png)
 
-6. Type the email address into the invite people box, hit enter then click `send`
+6. Invite the person by entering their email address and hitting `invite` or `send`
 
 ![Invite people](https://github.com/nz-social-investment-agency/sia_analytical_processes/blob/master/resources/mendeley_type_names.png)
 
