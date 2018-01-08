@@ -11,7 +11,7 @@
 [[Access to Mendeley Groups]]
 
 # Guidelines
-[Coding Style Guide](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/siu_coding_style_guide_v1.0.html)
+[Coding Style Guide](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/sia_coding_style_guide.html)
 
 [Code Style Critique](https://nz-social-investment-agency.github.io/sia_analytical_processes/output/coding_style_critique.html)
 
